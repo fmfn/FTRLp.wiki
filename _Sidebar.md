@@ -2,4 +2,4 @@ Home
 
 DataGen
 
-FTRL
+[FTRLp](https://github.com/fmfn/FTRLp/wiki/FTRLp-object)
