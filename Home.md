@@ -7,6 +7,5 @@ In this implementation you can find a data generation object to extract, transfo
 This code follows the algorithm by H. B. McMahan et. al. It minimizes the LogLoss function iteratively with a combination of L2 and L1 (centralized at the current point) norms and adaptive, per coordinate learning rates.
 
 References:
-    * Follow-the-Regularized-Leader and Mirror Descent: Equivalent Theorems
-      and L1 Regularization, H. Brendan McMahan
-    * Ad Click Prediction: a View from the Trenches, H. Brendan McMahan et. al.
+* Follow-the-Regularized-Leader and Mirror Descent: Equivalent Theorems and L1 Regularization, H. Brendan McMahan
+* Ad Click Prediction: a View from the Trenches, H. Brendan McMahan et. al.
